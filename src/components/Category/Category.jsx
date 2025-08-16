@@ -1,5 +1,4 @@
 import React from 'react'
-import './Category.css'
 import { Link, useNavigate } from 'react-router-dom'
 const categoryInfo = [
   { name: "All", to: '/' },
